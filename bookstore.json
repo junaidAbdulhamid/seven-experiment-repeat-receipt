@@ -1,0 +1,53 @@
+{
+  "baseline": {
+    "id": "baseline",
+    "receipt": {
+      "dataset": "bookstore-v1",
+      "split": "holdout-v1",
+      "evaluator": "exact-category-v1",
+      "seed": 7,
+      "examples": 20
+    },
+    "correct": 14
+  },
+  "candidates": [
+    {
+      "id": "same-receipt",
+      "receipt": {
+        "dataset": "bookstore-v1",
+        "split": "holdout-v1",
+        "evaluator": "exact-category-v1",
+        "seed": 7,
+        "examples": 20
+      },
+      "correct": 16
+    },
+    {
+      "id": "different-split",
+      "receipt": {
+        "dataset": "bookstore-v1",
+        "split": "holdout-v2",
+        "evaluator": "exact-category-v1",
+        "seed": 9,
+        "examples": 20
+      },
+      "correct": 18
+    },
+    {
+      "id": "different-seed",
+      "receipt": {
+        "dataset": "bookstore-v1",
+        "split": "holdout-v1",
+        "evaluator": "exact-category-v1",
+        "seed": 8,
+        "examples": 20
+      },
+      "correct": 19
+    }
+  ],
+  "expected_repeat_seeds": [
+    7,
+    8,
+    9
+  ]
+}
